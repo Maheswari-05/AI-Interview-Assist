@@ -1,0 +1,6 @@
+{
+  "name": "VIVAI - AI Interview Preparation Assistant",
+  "description": "Production-ready Agentic AI interview preparation system with multi-agent orchestration, resume analysis, adaptive interview room, voice support, live evaluation, career coaching, and progress analytics.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
